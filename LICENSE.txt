@@ -1,0 +1,11 @@
+Community Atlas example code license
+
+Hooman Pegahmehr grants you a nonexclusive, worldwide, royalty-free license to use, copy and modify the original example code in this book and its companion. This includes the listings, scripts, tests and configuration examples.
+
+You may build, deploy and sell your own applications using that code, including sites you run for paying clients. You may charge for access. You may supply code as part of a working application, including the JavaScript a browser needs to run it.
+
+You may not publish, share or sell the companion, its chapter folders or the example code as standalone materials, even with changes. This includes public source repositories, starter kits, templates and course downloads that redistribute the examples. You may keep private working copies and backups.
+
+This license does not cover the book’s prose, illustrations, screenshots or cover. You may use the supplied garden.png drawing to complete the exercises. Replace it with artwork you have permission to use before publishing your site.
+
+Third-party software and assets keep their own licenses. These terms do not restrict your original work or any rights you have under applicable law. The examples are provided as is, without warranty to the extent permitted by law.
